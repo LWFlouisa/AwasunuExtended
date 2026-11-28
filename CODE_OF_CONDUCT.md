@@ -21,7 +21,7 @@ Do Not Assume because we met before that you have permission to change or alter 
 
 <b><i>DMCAs</i></b> Do not attempt to acquire this repository through legal means unless you actually own the software and contribute to the repository as the admin.
 
-<b><i>Extension Languages</i></b> Do not recommend implementations in Zig or Rust, users that insist on this change will be permanently blocked from maintainer status. And all changes made in Zig reversed.
+<b><i>Extension Languages</i></b> Do not recommend or suggest extension languages, without asking me what my goals are for my scripting language. If I want to implement in a language, Ill look into it myself. All changes made in Rust or Zig will be reversed if not made without my approval.
 
 ## Technical Requirements / Guidelines
 
